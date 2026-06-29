@@ -1,0 +1,11 @@
+telethon
+python-dotenv
+pandas
+psycopg2-binary
+sqlalchemy
+dbt-postgres
+fastapi
+uvicorn
+ultralytics
+dagster
+dagster-webserver
